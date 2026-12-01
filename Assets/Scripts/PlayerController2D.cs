@@ -1,110 +1,94 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
-using UnityEngine.UI;
 
 public class PlayerController2D : MonoBehaviour
 {
-    [Header("MOVIMENTAÇÃO")]
-    public float speed = 5f;
+    [Header("Movimentação")]
+    public float velocidade = 5f;
 
-    [Header("VIDA")]
-    public float maxHealth = 100f;
-    public float currentHealth;
+    [Header("Colisão sem Rigidbody")]
+    public LayerMask camadaObstaculos; // Marque "Obstaculos" no Inspector
+    public Vector2 tamanhoColisor = new Vector2(0.7f, 0.4f); // Largura e altura da área de colisão
+    public Vector2 offsetColisor = new Vector2(0f, -0.3f);  // Posição (geralmente nos pés do player)
 
-    [Header("INTERFACE")]
-    public Slider healthBar;
-
-    [Header("COMPONENTES")]
-    public Rigidbody2D rb;
+    [Header("Controles")]
+    public InputActionReference moveAction;
     public SpriteRenderer sprite;
 
-    [Header("CONTROLES")]
-    public InputActionReference moveAction;
+    private Vector2 inputMovimento;
 
-    private Vector2 moveInput;
-    private bool dead;
+    private void Awake()
+    {
+        if (sprite == null) sprite = GetComponent<SpriteRenderer>();
+    }
 
     private void OnEnable()
     {
-        if (moveAction != null)
+        if (moveAction != null && moveAction.action != null)
             moveAction.action.Enable();
     }
 
     private void OnDisable()
     {
-        if (moveAction != null)
+        if (moveAction != null && moveAction.action != null)
             moveAction.action.Disable();
-    }
-
-    private void Start()
-    {
-        currentHealth = maxHealth;
-        UpdateHealthBar();
     }
 
     private void Update()
     {
-        if (dead) return;
-
-        // Lê os eixos X e Y (WASD / Setas / Analógico)
-        moveInput = moveAction.action.ReadValue<Vector2>();
-
-        // Normaliza para evitar que o personagem ande mais rápido na diagonal
-        if (moveInput.sqrMagnitude > 1f)
+        if (GameManager.Instance != null && !GameManager.Instance.jogoAtivo)
         {
-            moveInput.Normalize();
+            inputMovimento = Vector2.zero;
+            return;
         }
 
-        // Vira o sprite para esquerda ou direita conforme o movimento horizontal
-        if (moveInput.x != 0)
+        if (moveAction != null && moveAction.action != null)
         {
-            sprite.flipX = moveInput.x < 0;
+            inputMovimento = moveAction.action.ReadValue<Vector2>();
         }
-    }
-
-    private void FixedUpdate()
-    {
-        if (dead) return;
-
-        // Aplica movimento nos dois eixos (X e Y)
-        rb.linearVelocity = moveInput * speed;
-    }
-
-    public void TakeDamage(float damage)
-    {
-        if (dead) return;
-
-        currentHealth -= damage;
-        currentHealth = Mathf.Clamp(currentHealth, 0, maxHealth);
-        UpdateHealthBar();
-
-        if (currentHealth <= 0)
+        else if (Keyboard.current != null)
         {
-            Die();
+            float x = (Keyboard.current.dKey.isPressed || Keyboard.current.rightArrowKey.isPressed ? 1f : 0f) -
+                      (Keyboard.current.aKey.isPressed || Keyboard.current.leftArrowKey.isPressed ? 1f : 0f);
+            float y = (Keyboard.current.wKey.isPressed || Keyboard.current.upArrowKey.isPressed ? 1f : 0f) -
+                      (Keyboard.current.sKey.isPressed || Keyboard.current.downArrowKey.isPressed ? 1f : 0f);
+            inputMovimento = new Vector2(x, y);
         }
+
+        if (inputMovimento.sqrMagnitude > 1f)
+            inputMovimento.Normalize();
+
+        if (inputMovimento.x != 0 && sprite != null)
+            sprite.flipX = inputMovimento.x < 0;
+
+        MoverComColisao();
     }
 
-    public void Heal(float amount)
+    private void MoverComColisao()
     {
-        if (dead) return;
+        if (inputMovimento == Vector2.zero) return;
 
-        currentHealth += amount;
-        currentHealth = Mathf.Clamp(currentHealth, 0, maxHealth);
-        UpdateHealthBar();
-    }
+        Vector2 deslocamento = inputMovimento * velocidade * Time.deltaTime;
 
-    private void UpdateHealthBar()
-    {
-        if (healthBar != null)
+        // Testa movimento no eixo X
+        Vector2 posicaoTesteX = (Vector2)transform.position + offsetColisor + new Vector2(deslocamento.x, 0f);
+        if (Physics2D.OverlapBox(posicaoTesteX, tamanhoColisor, 0f, camadaObstaculos) == null)
         {
-            healthBar.value = currentHealth / maxHealth;
+            transform.position += new Vector3(deslocamento.x, 0f, 0f);
+        }
+
+        // Testa movimento no eixo Y
+        Vector2 posicaoTesteY = (Vector2)transform.position + offsetColisor + new Vector2(0f, deslocamento.y);
+        if (Physics2D.OverlapBox(posicaoTesteY, tamanhoColisor, 0f, camadaObstaculos) == null)
+        {
+            transform.position += new Vector3(0f, deslocamento.y, 0f);
         }
     }
 
-    private void Die()
+    // Desenha uma caixa verde na aba Scene para você enxergar a área de colisão do Player
+    private void OnDrawGizmosSelected()
     {
-        dead = true;
-        rb.linearVelocity = Vector2.zero;
-        Debug.Log("Personagem morreu!");
+        Gizmos.color = Color.green;
+        Gizmos.DrawWireCube((Vector2)transform.position + offsetColisor, tamanhoColisor);
     }
 }

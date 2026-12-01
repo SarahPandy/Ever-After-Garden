@@ -2,130 +2,176 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 using TMPro;
 
+
 public class NPCDialogo : MonoBehaviour
 {
     [Header("Identidade da NPC")]
-    public string nomeNPC = "Flora";
-    [TextArea(2, 4)]
-    public string[] falas = new string[]
+    [SerializeField] private string nomeNPC = "Flora";
+    [SerializeField, TextArea(2, 4)]
+    private string[] falas =
     {
-        "Olá! Eu sou a Flora. As Indústrias derrubaram nosso bosque antigo para expandir seus galpões e despejar resíduos no lago.",
-        "Sem as árvores para filtrar o ar e segurar o solo, a poluição está sufocando toda a cidade.",
-        "Sua missão é rápida: recolha o lixo espalhado para conseguir sementes, plante mudas nos canteiros e regue até crescerem."
+        "Olá! Eu sou a Flora. Sua missão é rápida: recolha o lixo espalhado para conseguir sementes, plante mudas nos canteiros e regue até crescerem."
     };
 
+
     [Header("Referências de UI")]
-    public GameObject painelDialogo;
-    public TextMeshProUGUI textoNomeNPC;
-    public TextMeshProUGUI textoFala;
-    public GameObject indicadorInteracao;
+    [SerializeField] private GameObject painelDialogo;
+    [SerializeField] private TextMeshProUGUI textoNomeNPC;
+    [SerializeField] private TextMeshProUGUI textoFala;
+    [SerializeField] private GameObject indicadorInteracao;
+
 
     [Header("Configurações")]
-    public bool iniciarAutomaticamente = true;
-    public float distanciaInteracao = 2.0f;
+    [SerializeField] private bool iniciarAutomaticamente = true;
+    [SerializeField] private float distanciaInteracao = 2f;
 
-    private int indiceFalaAtual = 0;
-    private bool emDialogo = false;
+
+    private int indiceFalaAtual;
+    private bool emDialogo;
     private Transform playerTransform;
-    private int frameDeAbertura = -1;
+    private int frameUltimaTroca = -1; // abertura OU fechamento
+
+
+    private float DistanciaQuadrada => distanciaInteracao * distanciaInteracao;
+
 
     private void Start()
     {
-        GameObject player = GameObject.FindGameObjectWithTag("Player");
-        if (player != null)
-        {
-            playerTransform = player.transform;
-        }
+        BuscarPlayer();
 
-        if (painelDialogo != null)
-            painelDialogo.SetActive(false);
 
-        if (iniciarAutomaticamente && falas != null && falas.Length > 0)
-        {
+        if (painelDialogo != null) painelDialogo.SetActive(false);
+        if (indicadorInteracao != null) indicadorInteracao.SetActive(false);
+
+
+        if (iniciarAutomaticamente && TemFalas())
             IniciarDialogo();
-        }
     }
+
 
     private void Update()
     {
-        bool pertoDoNPC = false;
-
-        if (playerTransform != null)
+        if (playerTransform == null)
         {
-            float distancia = Vector2.Distance(transform.position, playerTransform.position);
-            pertoDoNPC = distancia <= distanciaInteracao;
+            BuscarPlayer(); // tenta de novo se o player surgiu depois
+            return;
         }
 
-        if (indicadorInteracao != null)
-        {
-            indicadorInteracao.SetActive(pertoDoNPC && !emDialogo);
-        }
 
-        bool apertouInteragir = Keyboard.current != null &&
-                                (Keyboard.current.spaceKey.wasPressedThisFrame || Keyboard.current.eKey.wasPressedThisFrame);
+        bool perto = EstaPerto();
+        AtualizarIndicador(perto);
 
-        if (apertouInteragir && Time.frameCount != frameDeAbertura)
-        {
-            if (emDialogo)
-            {
-                ProximaFala();
-            }
-            else if (pertoDoNPC && JogoEstaAtivo())
-            {
-                IniciarDialogo();
-            }
-        }
+
+        if (!ApertouInteragir() || Time.frameCount == frameUltimaTroca) return;
+
+
+        if (emDialogo)
+            ProximaFala();
+        else if (perto && JogoEstaAtivo())
+            IniciarDialogo();
     }
+
+
+    private void OnDisable()
+    {
+        // Evita travar o jogo se o NPC for desativado no meio da conversa
+        if (emDialogo) EncerrarDialogo();
+    }
+
 
     public void IniciarDialogo()
     {
-        if (falas == null || falas.Length == 0) return;
+        if (emDialogo || !TemFalas()) return;
+
 
         emDialogo = true;
         indiceFalaAtual = 0;
-        frameDeAbertura = Time.frameCount;
+        frameUltimaTroca = Time.frameCount;
         DefinirJogoAtivo(false);
+
 
         if (painelDialogo != null) painelDialogo.SetActive(true);
         if (textoNomeNPC != null) textoNomeNPC.text = nomeNPC;
-        if (textoFala != null) textoFala.text = falas[indiceFalaAtual];
+        MostrarFalaAtual();
     }
+
 
     public void ProximaFala()
     {
-        indiceFalaAtual++;
+        if (!emDialogo) return;
 
+
+        indiceFalaAtual++;
         if (indiceFalaAtual < falas.Length)
-        {
-            if (textoFala != null) textoFala.text = falas[indiceFalaAtual];
-        }
+            MostrarFalaAtual();
         else
-        {
             EncerrarDialogo();
-        }
     }
+
 
     private void EncerrarDialogo()
     {
         emDialogo = false;
+        frameUltimaTroca = Time.frameCount; // impede que o mesmo input vire outra ação
         if (painelDialogo != null) painelDialogo.SetActive(false);
-
         DefinirJogoAtivo(true);
-        Time.timeScale = 1f;
     }
 
-    private bool JogoEstaAtivo()
+
+    // ---------- Helpers ----------
+
+
+    private void MostrarFalaAtual()
     {
-        if (GameManager.Instance != null)
-            return GameManager.Instance.jogoAtivo;
-        return true;
+        if (textoFala != null) textoFala.text = falas[indiceFalaAtual];
     }
 
-    private void DefinirJogoAtivo(bool ativo)
+
+    private bool TemFalas() => falas != null && falas.Length > 0;
+
+
+    private void BuscarPlayer()
+    {
+        GameObject player = GameObject.FindGameObjectWithTag("Player");
+        if (player != null) playerTransform = player.transform;
+    }
+
+
+    private bool EstaPerto()
+    {
+        Vector2 delta = transform.position - playerTransform.position;
+        return delta.sqrMagnitude <= DistanciaQuadrada;
+    }
+
+
+    private void AtualizarIndicador(bool perto)
+    {
+        if (indicadorInteracao == null) return;
+
+
+        bool deveMostrar = perto && !emDialogo;
+        if (indicadorInteracao.activeSelf != deveMostrar)
+            indicadorInteracao.SetActive(deveMostrar);
+    }
+
+
+    private static bool ApertouInteragir()
+    {
+        var kb = Keyboard.current;
+        return kb != null && (kb.spaceKey.wasPressedThisFrame || kb.eKey.wasPressedThisFrame);
+    }
+
+
+    private static bool JogoEstaAtivo()
+        => GameManager.Instance == null || GameManager.Instance.jogoAtivo;
+
+
+    private static void DefinirJogoAtivo(bool ativo)
     {
         if (GameManager.Instance != null)
             GameManager.Instance.jogoAtivo = ativo;
     }
+
 
     private void OnDrawGizmosSelected()
     {
