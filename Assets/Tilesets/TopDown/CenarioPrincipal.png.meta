@@ -100,7 +100,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: tilemap_packed_0
+      name: CenarioPrincipal_0
       rect:
         serializedVersion: 2
         x: 0
@@ -113,16 +113,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 3c28bcb1299a4dbe0800000000000000
-      internalID: -1453350334737186109
+      spriteID: 3f713f1c19335b74db7dc3421ffbb3d5
+      internalID: -938671642
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_1
+      name: CenarioPrincipal_1
       rect:
         serializedVersion: 2
         x: 16
@@ -137,14 +137,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 0b0377e1d33de404898240170bc91724
-      internalID: -459323507
+      spriteID: baf4e28565ba7924ba1bb761b12836bb
+      internalID: -207424851
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_2
+      name: CenarioPrincipal_2
       rect:
         serializedVersion: 2
         x: 32
@@ -159,14 +159,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: d0caccea9f407c44d90cd6de9bddca14
-      internalID: 430571408
+      spriteID: 14a969d639f99d64ea41e74cd54b4971
+      internalID: -819192043
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_3
+      name: CenarioPrincipal_3
       rect:
         serializedVersion: 2
         x: 48
@@ -181,14 +181,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 50be2b3453419c24ca8cbb6601820272
-      internalID: 1720707640
+      spriteID: e27e8b7da8ac4ab47819d61d79ed1784
+      internalID: 259677112
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_4
+      name: CenarioPrincipal_4
       rect:
         serializedVersion: 2
         x: 64
@@ -203,14 +203,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: c22f33b0be29c584883f299fb801793f
-      internalID: -1384172916
+      spriteID: 47875d57e46573e4487cbf333afc63de
+      internalID: 161192525
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_5
+      name: CenarioPrincipal_5
       rect:
         serializedVersion: 2
         x: 80
@@ -225,14 +225,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 22b2f2f45fd77324cbfc01a4900d77e2
-      internalID: 1460286650
+      spriteID: 54e0f61f079f2f14bb8b30199f2040f1
+      internalID: 1630396471
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_6
+      name: CenarioPrincipal_6
       rect:
         serializedVersion: 2
         x: 96
@@ -247,14 +247,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 6733e76deb074414fa1f55280916c74f
-      internalID: -1797555661
+      spriteID: 17b4b96b659a25c46bd5cac573a3fb73
+      internalID: 1772702002
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_7
+      name: CenarioPrincipal_7
       rect:
         serializedVersion: 2
         x: 112
@@ -269,14 +269,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 18e60b7a94a92c344b4c95608dec92ab
-      internalID: -1438408680
+      spriteID: 74d1ae1d0f2f2e941b3924bf30f0f214
+      internalID: -1616486075
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_8
+      name: CenarioPrincipal_8
       rect:
         serializedVersion: 2
         x: 128
@@ -291,14 +291,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 5fbd7ce3fe295be4e9e974fdbf72020a
-      internalID: -1947587901
+      spriteID: 33a61dbd253a20d4e83e3a62814a912c
+      internalID: 782417883
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_9
+      name: CenarioPrincipal_9
       rect:
         serializedVersion: 2
         x: 144
@@ -313,14 +313,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: b61fafdd6205708438ee08f793a8d0cc
-      internalID: 650886279
+      spriteID: 0ef364ce12e1abb4ab4c6639b88fe718
+      internalID: -1638658048
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_10
+      name: CenarioPrincipal_10
       rect:
         serializedVersion: 2
         x: 160
@@ -335,14 +335,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 2524b28392406c0479cbb0c5b429da31
-      internalID: 1566721339
+      spriteID: 2c0e3fbf57f29a04f96e4e202e3f33ec
+      internalID: -1362557650
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_11
+      name: CenarioPrincipal_11
       rect:
         serializedVersion: 2
         x: 176
@@ -357,14 +357,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 043017e002e8dfa478168c71270ec39d
-      internalID: -866855735
+      spriteID: 33800eebc7dd5c346b3311d1ce8f16ff
+      internalID: 501339881
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_12
+      name: CenarioPrincipal_12
       rect:
         serializedVersion: 2
         x: 0
@@ -379,14 +379,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 9815437e0f2328e4882aaac226507a04
-      internalID: 1517938647
+      spriteID: ef4192386fa73054d8664092efea790e
+      internalID: -1899544633
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_13
+      name: CenarioPrincipal_13
       rect:
         serializedVersion: 2
         x: 16
@@ -401,14 +401,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: b053fc95aa9d4cb41bb33600a52c64c2
-      internalID: -1566515382
+      spriteID: 762f8b375835e4d41897ef4328af87ef
+      internalID: -1489384583
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_14
+      name: CenarioPrincipal_14
       rect:
         serializedVersion: 2
         x: 32
@@ -423,14 +423,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: efe4a79edb0e4ec41a0b2864017287bd
-      internalID: 111235510
+      spriteID: e30ab9135bc271b4db14196fe3e815eb
+      internalID: 1413166844
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_15
+      name: CenarioPrincipal_15
       rect:
         serializedVersion: 2
         x: 48
@@ -445,14 +445,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: ee614318ed0d89c4cac9395e52449075
-      internalID: 302782865
+      spriteID: c96183b40937a1c469edea10e1da24d2
+      internalID: -1258008308
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_16
+      name: CenarioPrincipal_16
       rect:
         serializedVersion: 2
         x: 64
@@ -467,14 +467,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: d1e64e4dc5f0e804797f6fc2f0a00044
-      internalID: -1893153807
+      spriteID: e4d16565ab454804ead902f208473e3d
+      internalID: -1614574774
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_17
+      name: CenarioPrincipal_17
       rect:
         serializedVersion: 2
         x: 80
@@ -489,14 +489,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 4677bc592ef972b4a949c9851728322c
-      internalID: 179461605
+      spriteID: 21210a16f976de648aad01ec10868e21
+      internalID: 327133572
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_18
+      name: CenarioPrincipal_18
       rect:
         serializedVersion: 2
         x: 96
@@ -511,14 +511,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: bd37fb1f4ec4c6c40872f103615b71b9
-      internalID: 2107311525
+      spriteID: 1b5300ddd20d8d44f9896e0851c20990
+      internalID: 1827561686
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_19
+      name: CenarioPrincipal_19
       rect:
         serializedVersion: 2
         x: 112
@@ -533,14 +533,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 2ae79901259914f40b65d461a679e241
-      internalID: 1743729906
+      spriteID: 62473a175ab444f41af6a9b429b71c79
+      internalID: 1397418116
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_20
+      name: CenarioPrincipal_20
       rect:
         serializedVersion: 2
         x: 128
@@ -555,14 +555,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: ae0cd2e96bcc428439ffd7c0456571e5
-      internalID: -851638721
+      spriteID: 12f7e907515c6464abf5c1220d0d07f0
+      internalID: 1659134250
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_21
+      name: CenarioPrincipal_21
       rect:
         serializedVersion: 2
         x: 144
@@ -577,14 +577,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: a03f63690aafd024cbe7ed0c6a3b194d
-      internalID: 967703784
+      spriteID: 7e37f998f7b0d2943a68d4d50cfc8f07
+      internalID: 1246803371
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_22
+      name: CenarioPrincipal_22
       rect:
         serializedVersion: 2
         x: 160
@@ -599,14 +599,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: feac849b9075fbf4194e69334662b68a
-      internalID: 208410483
+      spriteID: fe7c737b262c2c6478c14085455b9182
+      internalID: -1173457386
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_23
+      name: CenarioPrincipal_23
       rect:
         serializedVersion: 2
         x: 176
@@ -621,14 +621,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 3a4d6ca852fbb434892457347dcb9ee5
-      internalID: -355440211
+      spriteID: 294b5ab8e277f9149ae9007fe73528cb
+      internalID: -493650489
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_24
+      name: CenarioPrincipal_24
       rect:
         serializedVersion: 2
         x: 0
@@ -643,14 +643,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 96d410850a681a04fab3dff97299cc9a
-      internalID: 1972068449
+      spriteID: e60f4125cda070548a48bddcc767bcd3
+      internalID: 1502741534
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_25
+      name: CenarioPrincipal_25
       rect:
         serializedVersion: 2
         x: 16
@@ -665,14 +665,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 3f2b3b48d91ac41439ec49fde7c98896
-      internalID: 1566282979
+      spriteID: 5a43e58f9604cd949aa1fca4f5860204
+      internalID: -1850825838
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_26
+      name: CenarioPrincipal_26
       rect:
         serializedVersion: 2
         x: 32
@@ -687,14 +687,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 4328a6cb81267654e9e548ce590cc73f
-      internalID: 2086349951
+      spriteID: 23c169c25f6fd6649a8c5171fe32450e
+      internalID: 363097469
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_27
+      name: CenarioPrincipal_27
       rect:
         serializedVersion: 2
         x: 48
@@ -709,14 +709,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: c9f24dbdde167a640a46ec8841f9221d
-      internalID: -1038959395
+      spriteID: 4f97fe7241d6aa54d809977abf98f1ce
+      internalID: 913772642
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_28
+      name: CenarioPrincipal_28
       rect:
         serializedVersion: 2
         x: 64
@@ -731,14 +731,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: e5f222d19eb09144883cf111b4e02dc7
-      internalID: -1556401244
+      spriteID: 6656ad686a4fd7a47adb7613fb813d29
+      internalID: -1676214724
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_29
+      name: CenarioPrincipal_29
       rect:
         serializedVersion: 2
         x: 80
@@ -753,14 +753,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 0ef58baeee6fd4f45b6497e5359fd008
-      internalID: 512904308
+      spriteID: 27d56170270e87340ba67092d76623ed
+      internalID: -1112598091
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_30
+      name: CenarioPrincipal_30
       rect:
         serializedVersion: 2
         x: 96
@@ -775,14 +775,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: f4062441b1e6d0044b21b09c32c6e083
-      internalID: 1740498879
+      spriteID: dd995368a90b51e4c936be4d1b9d1953
+      internalID: -1037699026
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_31
+      name: CenarioPrincipal_31
       rect:
         serializedVersion: 2
         x: 112
@@ -797,14 +797,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: c4fc26e686b3a744a9258ade6d524ccd
-      internalID: 88131440
+      spriteID: c8cb0eb939b344346b2e722f0de772df
+      internalID: -655229791
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_32
+      name: CenarioPrincipal_32
       rect:
         serializedVersion: 2
         x: 128
@@ -819,14 +819,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: e2d391ff3ed4d0c4f8d29c95fd42ba7c
-      internalID: 1018370297
+      spriteID: 3f090e53e10335e489bfdc087131c892
+      internalID: 973994718
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_33
+      name: CenarioPrincipal_33
       rect:
         serializedVersion: 2
         x: 144
@@ -841,14 +841,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 8ef1d48d6e71e5b4ab967f90b9bc86fa
-      internalID: 1658001767
+      spriteID: 3644d12bd0c0ca44a88c31528f540282
+      internalID: 336086032
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_34
+      name: CenarioPrincipal_34
       rect:
         serializedVersion: 2
         x: 160
@@ -863,14 +863,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 49f2cb38ee7b825408fb49af0fc1216d
-      internalID: 1112767114
+      spriteID: 3a997ec50ceedd2428924c4ac8d9d517
+      internalID: -647404663
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_35
+      name: CenarioPrincipal_35
       rect:
         serializedVersion: 2
         x: 176
@@ -885,14 +885,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 0f9a0a994fff98d41bbb1c5d86e6595b
-      internalID: -554080407
+      spriteID: 61346621b9e2601469d9b628489e84c9
+      internalID: 531691759
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_36
+      name: CenarioPrincipal_36
       rect:
         serializedVersion: 2
         x: 0
@@ -907,14 +907,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: f2ec0d2beb725f9448903d7eb770f4ac
-      internalID: 582833762
+      spriteID: 7d61d94a7029d4f498e17eb29c5b1f9c
+      internalID: 1085182008
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_37
+      name: CenarioPrincipal_37
       rect:
         serializedVersion: 2
         x: 16
@@ -929,14 +929,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 7e1b2be042458b242adcbb3ed42d17c3
-      internalID: 807273008
+      spriteID: 94467a0606f2b464f96abf3d217f9c63
+      internalID: -9148188
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_38
+      name: CenarioPrincipal_38
       rect:
         serializedVersion: 2
         x: 32
@@ -951,14 +951,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 1b024869a0fa6c34cb964c334e28f39d
-      internalID: -646197329
+      spriteID: 21749765b42660f4d9aeec8e41a2ec3e
+      internalID: 1183948644
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_39
+      name: CenarioPrincipal_39
       rect:
         serializedVersion: 2
         x: 48
@@ -973,14 +973,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: fba5abdd86713af428a99fa03b7aeb23
-      internalID: -1212389174
+      spriteID: c61ac059fe38265458ab91cab8036839
+      internalID: -315874239
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_40
+      name: CenarioPrincipal_40
       rect:
         serializedVersion: 2
         x: 64
@@ -995,14 +995,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 5f588d03d9399f6428d4e3101bce9b26
-      internalID: 1349175383
+      spriteID: c3dc67868b18fb54c9b32b7ad7152a37
+      internalID: -1605778651
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_41
+      name: CenarioPrincipal_41
       rect:
         serializedVersion: 2
         x: 80
@@ -1017,14 +1017,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 3b9d6d1259c081f4490d4b6447622e27
-      internalID: 1844002626
+      spriteID: 3b9cfd09d373ee144a1ce55a243ce3fd
+      internalID: 1566799116
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_42
+      name: CenarioPrincipal_42
       rect:
         serializedVersion: 2
         x: 96
@@ -1039,14 +1039,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: b1ad26deeb1866945ae61d57d0f2f0a8
-      internalID: -586790107
+      spriteID: af55c54b05766c3409507bec58aedf12
+      internalID: -94965657
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_43
+      name: CenarioPrincipal_43
       rect:
         serializedVersion: 2
         x: 112
@@ -1061,14 +1061,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 58826106f3d0643438b6570c52e93cc3
-      internalID: 965068292
+      spriteID: b46b5346504e81e47a61cbaffedde71a
+      internalID: 1657632590
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_44
+      name: CenarioPrincipal_44
       rect:
         serializedVersion: 2
         x: 128
@@ -1083,14 +1083,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 774003e9d30979e429060ea21b6ea17d
-      internalID: -115687923
+      spriteID: 2742b9bb080f78e49bb56296ba62bc6e
+      internalID: -1199193836
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_45
+      name: CenarioPrincipal_45
       rect:
         serializedVersion: 2
         x: 144
@@ -1105,14 +1105,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: eb6e7766c00798b41ada08c1fe843338
-      internalID: -832386488
+      spriteID: 493618c3b8d3e2243833c2266afe59a5
+      internalID: 1938647910
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_46
+      name: CenarioPrincipal_46
       rect:
         serializedVersion: 2
         x: 160
@@ -1127,14 +1127,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 612e30d5f2843a94d84afc47d15d4c02
-      internalID: -1075508819
+      spriteID: a716f6a8dcd33344eb40fe37ae8822dd
+      internalID: -342012157
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_47
+      name: CenarioPrincipal_47
       rect:
         serializedVersion: 2
         x: 176
@@ -1149,14 +1149,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 1fe282ae365d72044a0bb35a01ad15ba
-      internalID: -890687894
+      spriteID: c633d8e1eea3639478b15359f2fde815
+      internalID: -1504393306
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_48
+      name: CenarioPrincipal_48
       rect:
         serializedVersion: 2
         x: 0
@@ -1171,14 +1171,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: cc9102a23cca25e47a34c9524ddb916d
-      internalID: -2017582736
+      spriteID: 3003b7ad7b398ab448b948a7c1acfeea
+      internalID: 411983960
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_49
+      name: CenarioPrincipal_49
       rect:
         serializedVersion: 2
         x: 16
@@ -1193,14 +1193,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 21fc4e0ad073375478e2138eb1c2f92d
-      internalID: 155277463
+      spriteID: 57ca9939bde08e54d84e0a13641bd2ec
+      internalID: -1502969947
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_50
+      name: CenarioPrincipal_50
       rect:
         serializedVersion: 2
         x: 32
@@ -1215,14 +1215,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 34c82922de003604ba9cb59d2e97e751
-      internalID: -1064973449
+      spriteID: db94a9a780b1b4c42aacfbbe6b29b782
+      internalID: -603666747
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_51
+      name: CenarioPrincipal_51
       rect:
         serializedVersion: 2
         x: 48
@@ -1237,14 +1237,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 80b2fabd71e89754a86e281fec99fc75
-      internalID: -534402197
+      spriteID: 58a409bd41122294fa986e6af747709b
+      internalID: 293882905
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_52
+      name: CenarioPrincipal_52
       rect:
         serializedVersion: 2
         x: 64
@@ -1259,14 +1259,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 0485a981c64ad9c49b6e9b4cc73a64a2
-      internalID: -1685108675
+      spriteID: 53e68a87005011942b4c8ba43eb1ea8b
+      internalID: -1436462752
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_53
+      name: CenarioPrincipal_53
       rect:
         serializedVersion: 2
         x: 80
@@ -1281,14 +1281,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: f2d3446220ab84e4eb0a764413f843c4
-      internalID: 1880854662
+      spriteID: 77f6535ff2f3036488c6fe46f05ef427
+      internalID: -1427055069
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_54
+      name: CenarioPrincipal_54
       rect:
         serializedVersion: 2
         x: 96
@@ -1303,14 +1303,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 2ccc634b897e8364498c691838a894ac
-      internalID: 1492027125
+      spriteID: 565bd113365923046af0bb8ca30e27d3
+      internalID: -186609802
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_55
+      name: CenarioPrincipal_55
       rect:
         serializedVersion: 2
         x: 112
@@ -1325,14 +1325,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: b1d2201052d65794da7b18942d17579e
-      internalID: -835867455
+      spriteID: f77010247ad0d1f418a3b2ab80d54378
+      internalID: 1702974089
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_56
+      name: CenarioPrincipal_56
       rect:
         serializedVersion: 2
         x: 128
@@ -1347,14 +1347,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 870764a277c8399429191961e1a9ad70
-      internalID: -191202461
+      spriteID: f5d9f479cd8585243816190e6b65c961
+      internalID: 250803702
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_57
+      name: CenarioPrincipal_57
       rect:
         serializedVersion: 2
         x: 144
@@ -1369,14 +1369,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 10a515044e2d92944a00567a4cf9af77
-      internalID: 1848462841
+      spriteID: e2b30270ae655744196a336394216479
+      internalID: 1189965744
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_58
+      name: CenarioPrincipal_58
       rect:
         serializedVersion: 2
         x: 160
@@ -1391,14 +1391,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 75d4f2b15ae72b0468da5965003e5cdf
-      internalID: -246896976
+      spriteID: 1ee754f1c05db0a43b93ccf3ee13a655
+      internalID: -434010584
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_59
+      name: CenarioPrincipal_59
       rect:
         serializedVersion: 2
         x: 176
@@ -1413,14 +1413,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 9e263cb1740f9334aa340d5967a6e0bc
-      internalID: 332229174
+      spriteID: 48b914d95887bd94d917bd3dd8c8cb59
+      internalID: -194287763
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_60
+      name: CenarioPrincipal_60
       rect:
         serializedVersion: 2
         x: 0
@@ -1435,14 +1435,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 275d3c3c5426a1543850bf9634455e68
-      internalID: -1526823933
+      spriteID: 0fc56219c36b6284ca8124c40102e59d
+      internalID: 1608577632
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_61
+      name: CenarioPrincipal_61
       rect:
         serializedVersion: 2
         x: 16
@@ -1457,14 +1457,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: ee315c588e53a074787e821b45ebcbb2
-      internalID: -965621447
+      spriteID: 32881a0134184ba488588cdf6dbbf726
+      internalID: -651611046
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_62
+      name: CenarioPrincipal_62
       rect:
         serializedVersion: 2
         x: 32
@@ -1479,14 +1479,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 4e5c30e807f181f469bff9f7f2c01a29
-      internalID: 104389685
+      spriteID: 6847cb6dbdd130245a06f0003e98ae4b
+      internalID: -1160943801
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_63
+      name: CenarioPrincipal_63
       rect:
         serializedVersion: 2
         x: 48
@@ -1501,14 +1501,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 92491baef2cebf74caf21026eaecb7f2
-      internalID: -1040164120
+      spriteID: 8131180bdda486648ac72c03f3be37dc
+      internalID: -1150056886
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_64
+      name: CenarioPrincipal_64
       rect:
         serializedVersion: 2
         x: 64
@@ -1523,14 +1523,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: e9e04f59fc60193419507289ad12fdc9
-      internalID: 707942670
+      spriteID: e604c96e202282941801aa09048b976c
+      internalID: -270747519
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_65
+      name: CenarioPrincipal_65
       rect:
         serializedVersion: 2
         x: 80
@@ -1545,14 +1545,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 36433b3b01878b140aa241faa9dba6dd
-      internalID: -1843029739
+      spriteID: 4b572db387176d74d94e959dbf26d449
+      internalID: -41855994
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_66
+      name: CenarioPrincipal_66
       rect:
         serializedVersion: 2
         x: 96
@@ -1567,14 +1567,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 3362ab218563ab0498e6ba0cb4c1d653
-      internalID: -1283696951
+      spriteID: f1fa6c8a279261643ad395c5e650c125
+      internalID: 154432792
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_67
+      name: CenarioPrincipal_67
       rect:
         serializedVersion: 2
         x: 112
@@ -1589,14 +1589,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 44f4019ddf62bb347bcef7689887a6cf
-      internalID: 352757331
+      spriteID: 94abc207610760d4584126fe4c8809d2
+      internalID: 63772958
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_68
+      name: CenarioPrincipal_68
       rect:
         serializedVersion: 2
         x: 128
@@ -1611,14 +1611,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 5b109d41b85560b43928753390f18c15
-      internalID: -1087915420
+      spriteID: db8c17d74989c4e40b3eeaad35aafcba
+      internalID: -619649898
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_69
+      name: CenarioPrincipal_69
       rect:
         serializedVersion: 2
         x: 144
@@ -1633,14 +1633,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 4f46297c3e04494448b02c5db548abf4
-      internalID: -301616760
+      spriteID: 75b7db4c08a1bc942a2cd5fe5693e92c
+      internalID: 383471628
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_70
+      name: CenarioPrincipal_70
       rect:
         serializedVersion: 2
         x: 160
@@ -1655,14 +1655,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: b41c751913c489447b7d3d9a88b6ac41
-      internalID: -533256043
+      spriteID: 8b5047f28c905f74caa38551e99d1317
+      internalID: -170922158
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_71
+      name: CenarioPrincipal_71
       rect:
         serializedVersion: 2
         x: 176
@@ -1677,14 +1677,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 3bf28a8eace44aa498b53c3c85315041
-      internalID: -1617612120
+      spriteID: 7dcd871fcc2b92448b7f9cae76436ab1
+      internalID: -932683392
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_72
+      name: CenarioPrincipal_72
       rect:
         serializedVersion: 2
         x: 0
@@ -1699,14 +1699,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 64548bebd0f6a964f98f136f5caf79a1
-      internalID: -351998819
+      spriteID: 1eab6f10df809564ba4b4480ff34302b
+      internalID: -1415091392
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_73
+      name: CenarioPrincipal_73
       rect:
         serializedVersion: 2
         x: 16
@@ -1721,14 +1721,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: c05cf80d79385d74da4658bf70315a36
-      internalID: 573189949
+      spriteID: e0b374d94a9349a4e948d23b94a7d46d
+      internalID: 1069967789
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_74
+      name: CenarioPrincipal_74
       rect:
         serializedVersion: 2
         x: 32
@@ -1743,14 +1743,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: f777aaa65d53be94c99215c3fc3ff93c
-      internalID: 1487421957
+      spriteID: 3d68eb3019399f046bbca1d6f48c970f
+      internalID: 1628064439
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_75
+      name: CenarioPrincipal_75
       rect:
         serializedVersion: 2
         x: 48
@@ -1765,14 +1765,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 8b32d2e2b6a1ec84995dfeb7f793d1de
-      internalID: -764508855
+      spriteID: 129a2a972d5eb2840af8af68523b38ca
+      internalID: 1314903314
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_76
+      name: CenarioPrincipal_76
       rect:
         serializedVersion: 2
         x: 64
@@ -1787,14 +1787,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 98dc4f87ff93673448fa44b3024e6b82
-      internalID: -331492114
+      spriteID: 32780ee15dd89464d91a80f618243129
+      internalID: 1984127114
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_77
+      name: CenarioPrincipal_77
       rect:
         serializedVersion: 2
         x: 80
@@ -1809,14 +1809,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 40a0ded18d5ca334094a1e3c77352d91
-      internalID: 1337598475
+      spriteID: b5cd5d5efd4e81e4490f9f88a557eb0d
+      internalID: -974743266
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_78
+      name: CenarioPrincipal_78
       rect:
         serializedVersion: 2
         x: 96
@@ -1831,14 +1831,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 782ae8dedb259a04bbeb2f73137de471
-      internalID: 1825266848
+      spriteID: a88c9e0dd42038a448a56acfc929039c
+      internalID: 928048199
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_79
+      name: CenarioPrincipal_79
       rect:
         serializedVersion: 2
         x: 112
@@ -1853,14 +1853,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 57701ae0d1fdcc149ad2c1ca333189fc
-      internalID: 1516975714
+      spriteID: 612a1fa9e66a3db40bdb5c4ebbd5ee8e
+      internalID: 1433544635
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_80
+      name: CenarioPrincipal_80
       rect:
         serializedVersion: 2
         x: 128
@@ -1875,14 +1875,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 31f23a779dcc53047b8e0cde3ff761e5
-      internalID: 194567326
+      spriteID: 86c8f3203bdcf4c468d70bfcbfea2bb6
+      internalID: 2053924894
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_81
+      name: CenarioPrincipal_81
       rect:
         serializedVersion: 2
         x: 144
@@ -1897,14 +1897,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: a458ea25183b0194a9434405d5d1fd54
-      internalID: -1933679228
+      spriteID: 420f8fbe68281ce409a1e87e609eefbe
+      internalID: -721061004
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_82
+      name: CenarioPrincipal_82
       rect:
         serializedVersion: 2
         x: 160
@@ -1919,14 +1919,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 900916b2d80967348bf5d3eafcbe9612
-      internalID: 1054420975
+      spriteID: e8d88d9608a323b47b09bcfd6121580d
+      internalID: -829055133
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_83
+      name: CenarioPrincipal_83
       rect:
         serializedVersion: 2
         x: 176
@@ -1941,14 +1941,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 5aa95ba10bceb214d8d497d789f443ab
-      internalID: 613185608
+      spriteID: 8a8750ab093a3314cb3a36d35d7d988f
+      internalID: 707255393
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_84
+      name: CenarioPrincipal_84
       rect:
         serializedVersion: 2
         x: 0
@@ -1963,14 +1963,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: ae4fabba8da5de24dbd78604647ac009
-      internalID: -307413563
+      spriteID: efefed50604003e459aee276ba6e86f9
+      internalID: -1341948582
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_85
+      name: CenarioPrincipal_85
       rect:
         serializedVersion: 2
         x: 16
@@ -1985,14 +1985,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 1f7335a07156a8949ba4343ef6ad02b6
-      internalID: -636241488
+      spriteID: 2a8fa3139f6d1bb43a5591dc1506f1df
+      internalID: -1811021403
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_86
+      name: CenarioPrincipal_86
       rect:
         serializedVersion: 2
         x: 32
@@ -2007,14 +2007,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 158be16cc0fb235499e268d626ab76dd
-      internalID: 1471962902
+      spriteID: 8b5f325548052b64aafd6061a1e7ef6b
+      internalID: 1554365908
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_87
+      name: CenarioPrincipal_87
       rect:
         serializedVersion: 2
         x: 48
@@ -2029,14 +2029,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: d1f0eabf235f2b44c8f57ef713a22197
-      internalID: 1556559062
+      spriteID: df1bf9bb0aac02e419a7832b693f0303
+      internalID: -1990362702
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_88
+      name: CenarioPrincipal_88
       rect:
         serializedVersion: 2
         x: 64
@@ -2051,14 +2051,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 54ea7b189937c9744a961c7296252b1d
-      internalID: 466863365
+      spriteID: c8ce070891f044b4190f8ba0851e56b1
+      internalID: 695218248
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_89
+      name: CenarioPrincipal_89
       rect:
         serializedVersion: 2
         x: 80
@@ -2073,14 +2073,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 28ef888f0d863404bbcfed97e233a938
-      internalID: 484985739
+      spriteID: dd2a6903387ab964fa22c5ae35100aaa
+      internalID: -1479123094
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_90
+      name: CenarioPrincipal_90
       rect:
         serializedVersion: 2
         x: 96
@@ -2095,14 +2095,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 782406c0184452142a57f4e38181ced8
-      internalID: -400226072
+      spriteID: 4100f772916885d4fad9848353b3d875
+      internalID: 675265131
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_91
+      name: CenarioPrincipal_91
       rect:
         serializedVersion: 2
         x: 112
@@ -2117,14 +2117,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 62d1f41dc4201d741833f6a35aeaa091
-      internalID: -1609343398
+      spriteID: ec37e83bced48114f8bdf05f03759139
+      internalID: 1227017
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_92
+      name: CenarioPrincipal_92
       rect:
         serializedVersion: 2
         x: 128
@@ -2139,14 +2139,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: ac8c3c0830307a443a6b7c23f7744f47
-      internalID: 950941161
+      spriteID: aeb12c57a1b67a045938d64510c61f0b
+      internalID: 266769704
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_93
+      name: CenarioPrincipal_93
       rect:
         serializedVersion: 2
         x: 144
@@ -2161,14 +2161,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 6d91e106971d74f4690b9cbc4409f04b
-      internalID: -1992586163
+      spriteID: 1de6df2284075964995e20c109c583f8
+      internalID: -2107804872
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_94
+      name: CenarioPrincipal_94
       rect:
         serializedVersion: 2
         x: 160
@@ -2183,14 +2183,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 2093f52d426a24e4aa8ec17ccd662e1b
-      internalID: -1867867712
+      spriteID: 44b5343556e50c642b322030e39a537e
+      internalID: -680806243
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_95
+      name: CenarioPrincipal_95
       rect:
         serializedVersion: 2
         x: 176
@@ -2205,14 +2205,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 900753b90479da8419efb976f15e68b8
-      internalID: 2144125119
+      spriteID: 3846a762254f13e4bbe51c8cf398bb4b
+      internalID: -1419074947
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_96
+      name: CenarioPrincipal_96
       rect:
         serializedVersion: 2
         x: 0
@@ -2227,14 +2227,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 754bfdc326a8fee4b9c0c2ccdc763c21
-      internalID: -749867301
+      spriteID: d1a74b6b6962a7a48baa10c947abeacd
+      internalID: 21838891
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_97
+      name: CenarioPrincipal_97
       rect:
         serializedVersion: 2
         x: 16
@@ -2249,14 +2249,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 75fc58465d787b647b15984fbbfc5be7
-      internalID: -1538182042
+      spriteID: 08308c45e2fb8e040b85574c13f4c6ca
+      internalID: -653193697
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_98
+      name: CenarioPrincipal_98
       rect:
         serializedVersion: 2
         x: 32
@@ -2271,14 +2271,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 92c666ad48be55b4ebc16f173b54739b
-      internalID: 1256217524
+      spriteID: 6e01bdb4bf71ce94384eaefe7243a0bd
+      internalID: 14344461
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_99
+      name: CenarioPrincipal_99
       rect:
         serializedVersion: 2
         x: 48
@@ -2293,14 +2293,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: c6d65bf07bad2e047be10edc04b571aa
-      internalID: 198446936
+      spriteID: ad48f2858a2acbf4e8e1cd571a74ca20
+      internalID: -1549422739
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_100
+      name: CenarioPrincipal_100
       rect:
         serializedVersion: 2
         x: 64
@@ -2315,14 +2315,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: bb790183380807c4cb6be9223308d6f3
-      internalID: 1360958979
+      spriteID: 881f65d0a6035fd43ae0902f8c52f03e
+      internalID: -550729811
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_101
+      name: CenarioPrincipal_101
       rect:
         serializedVersion: 2
         x: 80
@@ -2337,14 +2337,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 9113d53f7a6fef64cab8794f3164e588
-      internalID: 855525965
+      spriteID: f6c61922d365c0a47a258c0c571dd2bb
+      internalID: 1145999448
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_102
+      name: CenarioPrincipal_102
       rect:
         serializedVersion: 2
         x: 96
@@ -2359,14 +2359,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 2ad8601510ac9a3419c71d7e38ec7bfb
-      internalID: -1381182315
+      spriteID: 800613871dc0c8a42a09618d4cb2368c
+      internalID: -583290913
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_103
+      name: CenarioPrincipal_103
       rect:
         serializedVersion: 2
         x: 112
@@ -2381,14 +2381,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 7cc5eabd920169549961cdbc357629fd
-      internalID: -1958581596
+      spriteID: d60b0a45bca66cc4cb448b7f1dc30240
+      internalID: 623347199
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_104
+      name: CenarioPrincipal_104
       rect:
         serializedVersion: 2
         x: 128
@@ -2403,14 +2403,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 8ac77230358dc924fadcdd6702e46e69
-      internalID: -2014017968
+      spriteID: 6e5a04a7c6d1c184bb2bda1a8a613df7
+      internalID: 1217831621
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_105
+      name: CenarioPrincipal_105
       rect:
         serializedVersion: 2
         x: 144
@@ -2425,14 +2425,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 9f2d6bb8e7e7ea24093dbc11120f80cd
-      internalID: 1773404642
+      spriteID: 1da8820f3a662744eabd00cfd4c63be3
+      internalID: 1449093413
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_106
+      name: CenarioPrincipal_106
       rect:
         serializedVersion: 2
         x: 160
@@ -2447,14 +2447,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 62572f24e89958d47b383e19b6d8e4bd
-      internalID: -1456180608
+      spriteID: 45de90e5eac5ce74eb75ee59a7b05682
+      internalID: 1679795158
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_107
+      name: CenarioPrincipal_107
       rect:
         serializedVersion: 2
         x: 176
@@ -2469,14 +2469,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 27d66b421ae6cf94ca5fe30ab0313bba
-      internalID: 1198103532
+      spriteID: 31d0498c009cc1640840cd3c1b45fb12
+      internalID: 1828999358
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_108
+      name: CenarioPrincipal_108
       rect:
         serializedVersion: 2
         x: 0
@@ -2491,14 +2491,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: eaf2d7587f85ef14a8739de056b319de
-      internalID: -37870178
+      spriteID: c5654682e4693314d941992783f02848
+      internalID: 913380611
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_109
+      name: CenarioPrincipal_109
       rect:
         serializedVersion: 2
         x: 16
@@ -2513,14 +2513,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 83b1f64c3045ee04e9c4967a1203d33e
-      internalID: -350671444
+      spriteID: 6764872c5b1d21d42898bae8ce1e2ebd
+      internalID: -551929851
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_110
+      name: CenarioPrincipal_110
       rect:
         serializedVersion: 2
         x: 32
@@ -2535,14 +2535,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 62e4067c2addb3e4bbd9bc2b1453044f
-      internalID: -1869343750
+      spriteID: d24ee146296fdd54fb811df98379182f
+      internalID: 1141233432
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_111
+      name: CenarioPrincipal_111
       rect:
         serializedVersion: 2
         x: 48
@@ -2557,14 +2557,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 8b8b6fe04a979f04dac73a42d191c10c
-      internalID: -1230224016
+      spriteID: 62513d26863d4864e941a142695cc15f
+      internalID: 1227110022
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_112
+      name: CenarioPrincipal_112
       rect:
         serializedVersion: 2
         x: 64
@@ -2579,14 +2579,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: cf8ef3782e0e1cf4184c1ba7ad974ba3
-      internalID: 1962650545
+      spriteID: fbbdc9ec0f02fb146a323b8071f9e476
+      internalID: -402230694
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_113
+      name: CenarioPrincipal_113
       rect:
         serializedVersion: 2
         x: 80
@@ -2601,14 +2601,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: e9b347ae9fce826478ef29a2af45847a
-      internalID: -1687566434
+      spriteID: 798076f0017becf46a266a4ca153efb9
+      internalID: -719002721
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_114
+      name: CenarioPrincipal_114
       rect:
         serializedVersion: 2
         x: 96
@@ -2623,14 +2623,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 8cda308670469d746829014c76d4a3ea
-      internalID: 1952055494
+      spriteID: 8edec99516386444296aa24f3f413afb
+      internalID: -1463155544
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_115
+      name: CenarioPrincipal_115
       rect:
         serializedVersion: 2
         x: 112
@@ -2645,14 +2645,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: adf1a5b796c4175478440c03ea3c204a
-      internalID: 891601526
+      spriteID: bf61dd67c797b1f49bbd13ea0c2a7f26
+      internalID: -1429182202
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_116
+      name: CenarioPrincipal_116
       rect:
         serializedVersion: 2
         x: 128
@@ -2667,14 +2667,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: d20b8de9514ce1145b40ecd862691646
-      internalID: -1015112349
+      spriteID: 55aba53d34e37de4887922a363748a2d
+      internalID: 76155724
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_117
+      name: CenarioPrincipal_117
       rect:
         serializedVersion: 2
         x: 144
@@ -2689,14 +2689,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 94734043fff86cb4580a21678602a8c7
-      internalID: -179813133
+      spriteID: 42d0bd9b5a24baf4eb04c20122c147d1
+      internalID: -1736868859
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_118
+      name: CenarioPrincipal_118
       rect:
         serializedVersion: 2
         x: 160
@@ -2711,14 +2711,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: d49a5c47f61088449a3b14870321d0e6
-      internalID: -291249909
+      spriteID: 6a2b54796a8d37f44b4b1f384d36d230
+      internalID: 1201935672
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_119
+      name: CenarioPrincipal_119
       rect:
         serializedVersion: 2
         x: 176
@@ -2733,14 +2733,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 33054c02d9d97fa4181da809decf4b00
-      internalID: -1492794166
+      spriteID: 16af75063a68eb741b5e076cb3f2b26b
+      internalID: -361927776
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_120
+      name: CenarioPrincipal_120
       rect:
         serializedVersion: 2
         x: 0
@@ -2755,14 +2755,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 289840110a8cdc04fbdc10c72d3eb5b1
-      internalID: 1233332923
+      spriteID: 54600a8fb995f6e41b9995719e782f42
+      internalID: 1310163822
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_121
+      name: CenarioPrincipal_121
       rect:
         serializedVersion: 2
         x: 16
@@ -2777,14 +2777,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: b730dae3db03ee8459b0983f8c0841c5
-      internalID: -1687670773
+      spriteID: 593a4a74d0677c94da035a3a69149d23
+      internalID: 606069723
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_122
+      name: CenarioPrincipal_122
       rect:
         serializedVersion: 2
         x: 32
@@ -2799,14 +2799,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 990e96fe738d23f4dbb44d60eea6cd71
-      internalID: 1823789157
+      spriteID: 2e6e062f6af0c2143b63b145f683685f
+      internalID: 1996488956
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_123
+      name: CenarioPrincipal_123
       rect:
         serializedVersion: 2
         x: 48
@@ -2821,14 +2821,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: fe680463769f3d842b3ced1c3dd559ee
-      internalID: -1045132707
+      spriteID: e332f845d820be245b9a4378efacae2c
+      internalID: -297525460
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_124
+      name: CenarioPrincipal_124
       rect:
         serializedVersion: 2
         x: 64
@@ -2843,14 +2843,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: f64ebba4af94b2d4192ebc7cd6b337e1
-      internalID: -601480855
+      spriteID: 53f2e2c68314f1243ab1cccf4c3a7584
+      internalID: -594951014
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_125
+      name: CenarioPrincipal_125
       rect:
         serializedVersion: 2
         x: 80
@@ -2865,14 +2865,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: d9370adb8a8d5a54a8004087c4b077b3
-      internalID: -1336358041
+      spriteID: 281bf481ee588f848b2776c56ea533f8
+      internalID: -1226273718
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_126
+      name: CenarioPrincipal_126
       rect:
         serializedVersion: 2
         x: 96
@@ -2887,14 +2887,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: b0c6889a0a7b49b4a843e1f7e52441d6
-      internalID: 53729291
+      spriteID: d615b563bf8d91f4485d7220dd9b4e23
+      internalID: -1337295189
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_127
+      name: CenarioPrincipal_127
       rect:
         serializedVersion: 2
         x: 112
@@ -2909,14 +2909,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: a4466faa08d390045916ff8981cf6c58
-      internalID: 83265819
+      spriteID: dc0a594c69ad6d1448c47ff101fe25c9
+      internalID: -1222344549
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_128
+      name: CenarioPrincipal_128
       rect:
         serializedVersion: 2
         x: 128
@@ -2931,14 +2931,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: e9a33b5a88fba6f4d8c5519339c46355
-      internalID: -783235732
+      spriteID: edc333395d2922642abf4fcb062d27a6
+      internalID: -233142351
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_129
+      name: CenarioPrincipal_129
       rect:
         serializedVersion: 2
         x: 144
@@ -2953,14 +2953,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 3a2b417ea3accb945ac293115cece279
-      internalID: 2023514121
+      spriteID: 6f1528b6d16e4c54291171be9bc3b00a
+      internalID: 714356776
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_130
+      name: CenarioPrincipal_130
       rect:
         serializedVersion: 2
         x: 160
@@ -2975,14 +2975,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: b3d75c4e594d8b4469ee29b297f028ed
-      internalID: -1011906403
+      spriteID: 5051e8270b38bac47b031118d348683b
+      internalID: -518522817
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tilemap_packed_131
+      name: CenarioPrincipal_131
       rect:
         serializedVersion: 2
         x: 176
@@ -2997,8 +2997,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 979f89a40b872dd4881ea0b9c4d59d81
-      internalID: -588982647
+      spriteID: 535d368483efb51439cea728b795566c
+      internalID: 498407765
       vertices: []
       indices: 
       edges: []
@@ -3019,138 +3019,138 @@ TextureImporter:
       - key: SpriteEditor.SliceSettings
         value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":16.0,"y":16.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      tilemap_packed_0: -1453350334737186109
-      tilemap_packed_1: -459323507
-      tilemap_packed_10: 1566721339
-      tilemap_packed_100: 1360958979
-      tilemap_packed_101: 855525965
-      tilemap_packed_102: -1381182315
-      tilemap_packed_103: -1958581596
-      tilemap_packed_104: -2014017968
-      tilemap_packed_105: 1773404642
-      tilemap_packed_106: -1456180608
-      tilemap_packed_107: 1198103532
-      tilemap_packed_108: -37870178
-      tilemap_packed_109: -350671444
-      tilemap_packed_11: -866855735
-      tilemap_packed_110: -1869343750
-      tilemap_packed_111: -1230224016
-      tilemap_packed_112: 1962650545
-      tilemap_packed_113: -1687566434
-      tilemap_packed_114: 1952055494
-      tilemap_packed_115: 891601526
-      tilemap_packed_116: -1015112349
-      tilemap_packed_117: -179813133
-      tilemap_packed_118: -291249909
-      tilemap_packed_119: -1492794166
-      tilemap_packed_12: 1517938647
-      tilemap_packed_120: 1233332923
-      tilemap_packed_121: -1687670773
-      tilemap_packed_122: 1823789157
-      tilemap_packed_123: -1045132707
-      tilemap_packed_124: -601480855
-      tilemap_packed_125: -1336358041
-      tilemap_packed_126: 53729291
-      tilemap_packed_127: 83265819
-      tilemap_packed_128: -783235732
-      tilemap_packed_129: 2023514121
-      tilemap_packed_13: -1566515382
-      tilemap_packed_130: -1011906403
-      tilemap_packed_131: -588982647
-      tilemap_packed_14: 111235510
-      tilemap_packed_15: 302782865
-      tilemap_packed_16: -1893153807
-      tilemap_packed_17: 179461605
-      tilemap_packed_18: 2107311525
-      tilemap_packed_19: 1743729906
-      tilemap_packed_2: 430571408
-      tilemap_packed_20: -851638721
-      tilemap_packed_21: 967703784
-      tilemap_packed_22: 208410483
-      tilemap_packed_23: -355440211
-      tilemap_packed_24: 1972068449
-      tilemap_packed_25: 1566282979
-      tilemap_packed_26: 2086349951
-      tilemap_packed_27: -1038959395
-      tilemap_packed_28: -1556401244
-      tilemap_packed_29: 512904308
-      tilemap_packed_3: 1720707640
-      tilemap_packed_30: 1740498879
-      tilemap_packed_31: 88131440
-      tilemap_packed_32: 1018370297
-      tilemap_packed_33: 1658001767
-      tilemap_packed_34: 1112767114
-      tilemap_packed_35: -554080407
-      tilemap_packed_36: 582833762
-      tilemap_packed_37: 807273008
-      tilemap_packed_38: -646197329
-      tilemap_packed_39: -1212389174
-      tilemap_packed_4: -1384172916
-      tilemap_packed_40: 1349175383
-      tilemap_packed_41: 1844002626
-      tilemap_packed_42: -586790107
-      tilemap_packed_43: 965068292
-      tilemap_packed_44: -115687923
-      tilemap_packed_45: -832386488
-      tilemap_packed_46: -1075508819
-      tilemap_packed_47: -890687894
-      tilemap_packed_48: -2017582736
-      tilemap_packed_49: 155277463
-      tilemap_packed_5: 1460286650
-      tilemap_packed_50: -1064973449
-      tilemap_packed_51: -534402197
-      tilemap_packed_52: -1685108675
-      tilemap_packed_53: 1880854662
-      tilemap_packed_54: 1492027125
-      tilemap_packed_55: -835867455
-      tilemap_packed_56: -191202461
-      tilemap_packed_57: 1848462841
-      tilemap_packed_58: -246896976
-      tilemap_packed_59: 332229174
-      tilemap_packed_6: -1797555661
-      tilemap_packed_60: -1526823933
-      tilemap_packed_61: -965621447
-      tilemap_packed_62: 104389685
-      tilemap_packed_63: -1040164120
-      tilemap_packed_64: 707942670
-      tilemap_packed_65: -1843029739
-      tilemap_packed_66: -1283696951
-      tilemap_packed_67: 352757331
-      tilemap_packed_68: -1087915420
-      tilemap_packed_69: -301616760
-      tilemap_packed_7: -1438408680
-      tilemap_packed_70: -533256043
-      tilemap_packed_71: -1617612120
-      tilemap_packed_72: -351998819
-      tilemap_packed_73: 573189949
-      tilemap_packed_74: 1487421957
-      tilemap_packed_75: -764508855
-      tilemap_packed_76: -331492114
-      tilemap_packed_77: 1337598475
-      tilemap_packed_78: 1825266848
-      tilemap_packed_79: 1516975714
-      tilemap_packed_8: -1947587901
-      tilemap_packed_80: 194567326
-      tilemap_packed_81: -1933679228
-      tilemap_packed_82: 1054420975
-      tilemap_packed_83: 613185608
-      tilemap_packed_84: -307413563
-      tilemap_packed_85: -636241488
-      tilemap_packed_86: 1471962902
-      tilemap_packed_87: 1556559062
-      tilemap_packed_88: 466863365
-      tilemap_packed_89: 484985739
-      tilemap_packed_9: 650886279
-      tilemap_packed_90: -400226072
-      tilemap_packed_91: -1609343398
-      tilemap_packed_92: 950941161
-      tilemap_packed_93: -1992586163
-      tilemap_packed_94: -1867867712
-      tilemap_packed_95: 2144125119
-      tilemap_packed_96: -749867301
-      tilemap_packed_97: -1538182042
-      tilemap_packed_98: 1256217524
-      tilemap_packed_99: 198446936
+      CenarioPrincipal_0: -938671642
+      CenarioPrincipal_1: -207424851
+      CenarioPrincipal_10: -1362557650
+      CenarioPrincipal_100: -550729811
+      CenarioPrincipal_101: 1145999448
+      CenarioPrincipal_102: -583290913
+      CenarioPrincipal_103: 623347199
+      CenarioPrincipal_104: 1217831621
+      CenarioPrincipal_105: 1449093413
+      CenarioPrincipal_106: 1679795158
+      CenarioPrincipal_107: 1828999358
+      CenarioPrincipal_108: 913380611
+      CenarioPrincipal_109: -551929851
+      CenarioPrincipal_11: 501339881
+      CenarioPrincipal_110: 1141233432
+      CenarioPrincipal_111: 1227110022
+      CenarioPrincipal_112: -402230694
+      CenarioPrincipal_113: -719002721
+      CenarioPrincipal_114: -1463155544
+      CenarioPrincipal_115: -1429182202
+      CenarioPrincipal_116: 76155724
+      CenarioPrincipal_117: -1736868859
+      CenarioPrincipal_118: 1201935672
+      CenarioPrincipal_119: -361927776
+      CenarioPrincipal_12: -1899544633
+      CenarioPrincipal_120: 1310163822
+      CenarioPrincipal_121: 606069723
+      CenarioPrincipal_122: 1996488956
+      CenarioPrincipal_123: -297525460
+      CenarioPrincipal_124: -594951014
+      CenarioPrincipal_125: -1226273718
+      CenarioPrincipal_126: -1337295189
+      CenarioPrincipal_127: -1222344549
+      CenarioPrincipal_128: -233142351
+      CenarioPrincipal_129: 714356776
+      CenarioPrincipal_13: -1489384583
+      CenarioPrincipal_130: -518522817
+      CenarioPrincipal_131: 498407765
+      CenarioPrincipal_14: 1413166844
+      CenarioPrincipal_15: -1258008308
+      CenarioPrincipal_16: -1614574774
+      CenarioPrincipal_17: 327133572
+      CenarioPrincipal_18: 1827561686
+      CenarioPrincipal_19: 1397418116
+      CenarioPrincipal_2: -819192043
+      CenarioPrincipal_20: 1659134250
+      CenarioPrincipal_21: 1246803371
+      CenarioPrincipal_22: -1173457386
+      CenarioPrincipal_23: -493650489
+      CenarioPrincipal_24: 1502741534
+      CenarioPrincipal_25: -1850825838
+      CenarioPrincipal_26: 363097469
+      CenarioPrincipal_27: 913772642
+      CenarioPrincipal_28: -1676214724
+      CenarioPrincipal_29: -1112598091
+      CenarioPrincipal_3: 259677112
+      CenarioPrincipal_30: -1037699026
+      CenarioPrincipal_31: -655229791
+      CenarioPrincipal_32: 973994718
+      CenarioPrincipal_33: 336086032
+      CenarioPrincipal_34: -647404663
+      CenarioPrincipal_35: 531691759
+      CenarioPrincipal_36: 1085182008
+      CenarioPrincipal_37: -9148188
+      CenarioPrincipal_38: 1183948644
+      CenarioPrincipal_39: -315874239
+      CenarioPrincipal_4: 161192525
+      CenarioPrincipal_40: -1605778651
+      CenarioPrincipal_41: 1566799116
+      CenarioPrincipal_42: -94965657
+      CenarioPrincipal_43: 1657632590
+      CenarioPrincipal_44: -1199193836
+      CenarioPrincipal_45: 1938647910
+      CenarioPrincipal_46: -342012157
+      CenarioPrincipal_47: -1504393306
+      CenarioPrincipal_48: 411983960
+      CenarioPrincipal_49: -1502969947
+      CenarioPrincipal_5: 1630396471
+      CenarioPrincipal_50: -603666747
+      CenarioPrincipal_51: 293882905
+      CenarioPrincipal_52: -1436462752
+      CenarioPrincipal_53: -1427055069
+      CenarioPrincipal_54: -186609802
+      CenarioPrincipal_55: 1702974089
+      CenarioPrincipal_56: 250803702
+      CenarioPrincipal_57: 1189965744
+      CenarioPrincipal_58: -434010584
+      CenarioPrincipal_59: -194287763
+      CenarioPrincipal_6: 1772702002
+      CenarioPrincipal_60: 1608577632
+      CenarioPrincipal_61: -651611046
+      CenarioPrincipal_62: -1160943801
+      CenarioPrincipal_63: -1150056886
+      CenarioPrincipal_64: -270747519
+      CenarioPrincipal_65: -41855994
+      CenarioPrincipal_66: 154432792
+      CenarioPrincipal_67: 63772958
+      CenarioPrincipal_68: -619649898
+      CenarioPrincipal_69: 383471628
+      CenarioPrincipal_7: -1616486075
+      CenarioPrincipal_70: -170922158
+      CenarioPrincipal_71: -932683392
+      CenarioPrincipal_72: -1415091392
+      CenarioPrincipal_73: 1069967789
+      CenarioPrincipal_74: 1628064439
+      CenarioPrincipal_75: 1314903314
+      CenarioPrincipal_76: 1984127114
+      CenarioPrincipal_77: -974743266
+      CenarioPrincipal_78: 928048199
+      CenarioPrincipal_79: 1433544635
+      CenarioPrincipal_8: 782417883
+      CenarioPrincipal_80: 2053924894
+      CenarioPrincipal_81: -721061004
+      CenarioPrincipal_82: -829055133
+      CenarioPrincipal_83: 707255393
+      CenarioPrincipal_84: -1341948582
+      CenarioPrincipal_85: -1811021403
+      CenarioPrincipal_86: 1554365908
+      CenarioPrincipal_87: -1990362702
+      CenarioPrincipal_88: 695218248
+      CenarioPrincipal_89: -1479123094
+      CenarioPrincipal_9: -1638658048
+      CenarioPrincipal_90: 675265131
+      CenarioPrincipal_91: 1227017
+      CenarioPrincipal_92: 266769704
+      CenarioPrincipal_93: -2107804872
+      CenarioPrincipal_94: -680806243
+      CenarioPrincipal_95: -1419074947
+      CenarioPrincipal_96: 21838891
+      CenarioPrincipal_97: -653193697
+      CenarioPrincipal_98: 14344461
+      CenarioPrincipal_99: -1549422739
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

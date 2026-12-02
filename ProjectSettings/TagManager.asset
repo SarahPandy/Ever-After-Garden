@@ -5,14 +5,15 @@ TagManager:
   serializedVersion: 3
   tags:
   - Obstaculos
+  - areaPlantio
   layers:
   - Default
   - TransparentFX
   - Ignore Raycast
-  - 
+  - Plantable
   - Water
   - UI
-  - 
+  - Tree
   - 
   - 
   - 

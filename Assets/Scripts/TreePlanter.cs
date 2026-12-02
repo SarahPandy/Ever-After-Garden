@@ -1,34 +1,42 @@
-using UnityEngine;
-using UnityEngine.InputSystem;
 using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.EventSystems;
+using UnityEngine.InputSystem;
 
 
 public class TreePlanter : MonoBehaviour
 {
-    [Header("PLANTIO")]
-    public GameObject treePrefab;
-    public LayerMask plantableLayer;
-    public Camera mainCamera;
+    [Header("Plantio")]
+    [SerializeField] private GameObject treePrefab;
+    [SerializeField] private LayerMask plantableLayer;
+    [SerializeField] private LayerMask treeLayer;
+    [SerializeField] private float minDistanceBetweenTrees = 0.5f;
+    [SerializeField] private Camera mainCamera;
 
 
-    [Header("CRESCIMENTO")]
-    public Sprite[] treeStages;
-    public float growthTime = 60f;
+    [Header("Crescimento")]
+    [SerializeField] private Sprite[] treeStages;
+    [SerializeField, Min(0.1f)] private float growthTime = 60f;
 
 
-    private class TreeData
+    private sealed class TreeData
     {
-        public GameObject tree;
-        public SpriteRenderer sprite;
-        public float growth;
-        public int currentStage;
+        public readonly SpriteRenderer Sprite;
+        public float Growth;
+        public int CurrentStage;
+
+
+        public TreeData(SpriteRenderer sprite) => Sprite = sprite;
     }
 
 
-    private List<TreeData> plantedTrees = new List<TreeData>();
+    private readonly List<TreeData> growingTrees = new List<TreeData>();
 
 
-    private void Start()
+    private int LastStage => treeStages.Length - 1;
+
+
+    private void Awake()
     {
         if (mainCamera == null)
             mainCamera = Camera.main;
@@ -37,124 +45,111 @@ public class TreePlanter : MonoBehaviour
 
     private void Update()
     {
-        // PLANTAR COM CLIQUE DO MOUSE
-        if (Mouse.current != null &&
-            Mouse.current.leftButton.wasPressedThisFrame)
-        {
-            PlantTree();
-        }
+        if (WasPlantClicked())
+            TryPlant();
 
 
-        // ATUALIZAR CRESCIMENTO
         GrowTrees();
     }
 
 
-    private void PlantTree()
+    private static bool WasPlantClicked()
     {
-        if (treePrefab == null || treeStages.Length == 0)
-            return;
+        var mouse = Mouse.current;
+        return mouse != null && mouse.leftButton.wasPressedThisFrame;
+    }
 
 
-        Vector2 mousePosition = Mouse.current.position.ReadValue();
+    private void TryPlant()
+    {
+        if (treePrefab == null) { Debug.LogWarning("treePrefab não atribuído"); return; }
+        if (treeStages == null || treeStages.Length == 0) { Debug.LogWarning("treeStages vazio"); return; }
+        if (mainCamera == null) { Debug.LogWarning("mainCamera nula"); return; }
 
 
-        Vector3 worldPosition = mainCamera.ScreenToWorldPoint(
-            new Vector3(
-                mousePosition.x,
-                mousePosition.y,
-                -mainCamera.transform.position.z
-            )
-        );
+        if (GameManager.Instance != null && !GameManager.Instance.jogoAtivo)
+        { Debug.LogWarning("Bloqueado: jogoAtivo = false"); return; }
 
 
-        worldPosition.z = 0;
+        if (EventSystem.current != null && EventSystem.current.IsPointerOverGameObject())
+        { Debug.LogWarning("Bloqueado: mouse sobre UI"); return; }
 
 
-        // VERIFICAR SE O LOCAL PERMITE PLANTIO
-        Collider2D ground = Physics2D.OverlapPoint(
-            worldPosition,
-            plantableLayer
-        );
+        Vector3 worldPos = GetMouseWorldPosition();
 
 
-        if (ground == null)
-            return;
+        if (Physics2D.OverlapPoint(worldPos, plantableLayer) == null)
+        { Debug.LogWarning($"Nenhum collider plantável em {worldPos}"); return; }
 
 
-        // CRIAR ÁRVORE
-        GameObject newTree = Instantiate(
-            treePrefab,
-            worldPosition,
-            Quaternion.identity
-        );
+        if (Physics2D.OverlapCircle(worldPos, minDistanceBetweenTrees, treeLayer) != null)
+        { Debug.LogWarning("Já existe árvore perto"); return; }
 
 
-        SpriteRenderer renderer =
-            newTree.GetComponentInChildren<SpriteRenderer>();
+        GameObject newTree = Instantiate(treePrefab, worldPos, Quaternion.identity);
+        var spriteRenderer = newTree.GetComponentInChildren<SpriteRenderer>();
 
 
-        if (renderer == null)
+        if (spriteRenderer == null)
         {
+            Debug.LogError($"{treePrefab.name} não possui SpriteRenderer.", treePrefab);
             Destroy(newTree);
             return;
         }
 
 
-        renderer.sprite = treeStages[0];
+        spriteRenderer.sprite = treeStages[0];
+        growingTrees.Add(new TreeData(spriteRenderer));
+    }
 
 
-        TreeData data = new TreeData();
-
-
-        data.tree = newTree;
-        data.sprite = renderer;
-        data.growth = 0;
-        data.currentStage = 0;
-
-
-        plantedTrees.Add(data);
-
-
-        Debug.Log("Árvore plantada!");
+    private Vector3 GetMouseWorldPosition()
+    {
+        Vector2 screenPos = Mouse.current.position.ReadValue();
+        float depth = -mainCamera.transform.position.z;
+        Vector3 world = mainCamera.ScreenToWorldPoint(new Vector3(screenPos.x, screenPos.y, depth));
+        world.z = 0f;
+        return world;
     }
 
 
     private void GrowTrees()
     {
-        foreach (TreeData tree in plantedTrees)
+        if (treeStages == null || treeStages.Length == 0) return;
+
+
+        for (int i = growingTrees.Count - 1; i >= 0; i--)
         {
-            if (tree.tree == null)
-                continue;
+            TreeData tree = growingTrees[i];
 
 
-            if (tree.currentStage >= treeStages.Length - 1)
-                continue;
-
-
-            tree.growth += Time.deltaTime;
-
-
-            float progress = Mathf.Clamp01(
-                tree.growth / growthTime
-            );
-
-
-            int stage = Mathf.Clamp(
-                Mathf.FloorToInt(progress * treeStages.Length),
-                0,
-                treeStages.Length - 1
-            );
-
-
-            if (stage != tree.currentStage)
+            // Árvore destruída por outro sistema
+            if (tree.Sprite == null)
             {
-                tree.currentStage = stage;
-                tree.sprite.sprite = treeStages[stage];
-
-
-                Debug.Log("Árvore cresceu!");
+                growingTrees.RemoveAt(i);
+                continue;
             }
+
+
+            tree.Growth += Time.deltaTime;
+
+
+            float progress = Mathf.Clamp01(tree.Growth / growthTime);
+            int stage = progress >= 1f
+                ? LastStage
+                : Mathf.FloorToInt(progress * LastStage);
+
+
+            if (stage != tree.CurrentStage)
+            {
+                tree.CurrentStage = stage;
+                tree.Sprite.sprite = treeStages[stage];
+            }
+
+
+            // Totalmente crescida: sai da lista de atualização
+            if (tree.CurrentStage >= LastStage)
+                growingTrees.RemoveAt(i);
         }
     }
 }
