@@ -50,9 +50,13 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Assets\Scripts\DialogoNpc.cs" />
+    <Compile Include="Assets\Scripts\SistemaColeta.cs" />
+    <Compile Include="Assets\Scripts\GeradorDeLixo.cs" />
+    <Compile Include="Assets\Scripts\Cronometro.cs" />
     <Compile Include="Assets\Scripts\TreePlanter.cs" />
     <Compile Include="Assets\Scripts\PlayerController2D.cs" />
     <Compile Include="Assets\Scripts\GameManager.cs" />
+    <Compile Include="Assets\Scripts\Lixeira.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="Assets\TextMesh Pro\Shaders\TMPro.cginc" />
